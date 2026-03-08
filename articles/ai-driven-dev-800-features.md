@@ -1,9 +1,9 @@
 ---
-title: "AIに800個のFeatureを任せて回した——Claude Code + 自作Dashboardによる個人開発オーケストレーションの全貌"
+title: "Claude Codeを3ヶ月自律運用して分かった「AIを信頼するが検証する」ための設計"
 emoji: "🏗️"
 type: "tech"
 topics: ["ClaudeCode", "AI駆動開発", "開発自動化", "マルチエージェント", "個人開発"]
-published: false
+published: true
 ---
 
 ## はじめに
